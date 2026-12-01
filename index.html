@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090e1b">
+<meta name="description" content="Brajesh Saini — Websites, mobile apps and digital solutions for growing businesses.">
+<title>Brajesh Saini | Digital Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+:root{--bg:#090e1b;--panel:#111a2c;--gold:#efc66b;--gold2:#ffe3a0;--white:#f5f6fa;--muted:#a7b0c2;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2941 0,transparent 38%),var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{min-height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:800 20px Manrope;letter-spacing:.05em}.brand span,.gold{color:var(--gold)}
+nav{display:flex;gap:23px;color:var(--muted);font-size:14px}nav a{display:flex;align-items:center;gap:7px;transition:.3s}nav a:hover{color:var(--gold)}nav svg{width:16px;height:16px;color:var(--gold);stroke-width:1.8}
+.hero{min-height:600px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center;padding:75px 0}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{font:800 clamp(42px,7vw,74px)/1.08 Manrope;letter-spacing:-.05em;margin:18px 0}.hero h1 span{color:var(--gold)}.lead{font-size:18px;color:var(--muted);max-width:620px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;transition:.3s}.btn:hover{transform:translateY(-2px)}.btn svg{width:17px;height:17px}.primary{background:var(--gold);color:#17130b}.secondary{border:1px solid var(--line)}
+.hero-card,.about-box{background:linear-gradient(145deg,#18253a,#0d1424);border:1px solid #efc66b40;border-radius:22px;padding:30px}.monogram{width:70px;height:70px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(135deg,var(--gold2),#b88735);color:#17130b;font:800 25px Manrope}.hero-card h2{font:700 24px Manrope;margin:20px 0 4px}.hero-card p,.muted{color:var(--muted)}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.mini{padding:12px;border:1px solid var(--line);border-radius:10px;font-size:12px;display:flex;align-items:center;gap:8px}.mini svg{width:16px;height:16px;color:var(--gold);flex-shrink:0}
+section{padding:75px 0}.section-head{margin-bottom:30px}.section-head h2,.about h2{font:800 clamp(28px,4vw,40px) Manrope;margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.mock-project{background:linear-gradient(145deg,#141f33,#0d1525);border:1px solid var(--line);border-radius:17px;padding:23px;transition:.3s}.card:hover,.mock-project:hover{transform:translateY(-5px);border-color:#efc66b60}.icon{width:52px;height:52px;display:flex;align-items:center;justify-content:center;color:var(--gold);background:#efc66b12;border:1px solid #efc66b35;border-radius:14px;margin-bottom:14px}.icon svg{width:26px;height:26px;stroke-width:1.8}.card h3,.mock-project h3{font:700 18px Manrope;margin:10px 0 5px}.card p,.mock-project .desc{font-size:14px;color:var(--muted);margin:0}
+.mockups{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.device-row{display:flex;justify-content:center;align-items:flex-end;gap:14px;min-height:260px;padding-top:15px}.phone{width:138px;height:250px;border:5px solid #29364b;border-radius:23px;background:#f8f8f5;color:#202638;padding:12px 9px;position:relative;overflow:hidden;font-family:Arial,sans-serif;box-shadow:0 12px 28px #0005;flex-shrink:0}.phone:before{content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);width:38px;height:5px;border-radius:5px;background:#29364b}.tiny{font-size:7px;color:#6b7280}.appname{font-size:12px;font-weight:800;margin:8px 0}.tile{background:#1d2b45;color:#fff;padding:10px 7px;border-radius:9px;font-size:10px;font-weight:bold;margin:8px 0}.tile.goldtile{background:#f0c66d;color:#211b0e}.food{display:flex;align-items:center;gap:6px;padding:7px 0;border-bottom:1px solid #e8e9ed;font-size:8px}.foodpic{width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,#f6c66e,#b84e2d);flex-shrink:0}.pill{display:inline-block;background:#f0c66d;color:#241d10;border-radius:10px;padding:4px 7px;font-size:7px}.navmini{position:absolute;bottom:7px;left:10px;right:10px;border-top:1px solid #e4e7ec;padding-top:5px;display:flex;justify-content:space-around;font-size:7px;color:#687386}
+.laptop{width:min(245px,48%);margin-bottom:8px}.laptop-screen{height:150px;border:5px solid #29364b;border-bottom-width:8px;border-radius:10px 10px 3px 3px;background:#f8f8f5;color:#202638;padding:9px;overflow:hidden;font-family:Arial}.laptop-base{height:7px;background:#687386;border-radius:0 0 9px 9px;margin:0 -8px}.webbar{height:12px;background:#1d2b45;border-radius:3px;margin-bottom:8px}.webhero{height:54px;border-radius:5px;background:linear-gradient(100deg,#1d2b45,#40516d);color:white;padding:9px;font-size:9px;font-weight:bold}.webtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:7px}.webtiles i{height:35px;background:#e4e7ec;border-radius:4px}.fake-line{height:6px;background:#e4e7ec;border-radius:5px;margin:7px 0}.project-label{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:13px;font-size:11px}.project-label span{font-size:10px;color:#e8d7ad;border:1px solid #efc66b40;padding:4px 8px;border-radius:20px}.note{font-size:12px;color:#8793a8;margin-top:20px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.about-box strong{font:800 40px Manrope;color:var(--gold)}.about p{color:var(--muted)}
+.contact{background:linear-gradient(135deg,#18253a,#101727);border:1px solid #efc66b40;border-radius:22px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font:800 30px Manrope;margin:5px 0}.contact p{color:var(--muted)}.contact-links{display:grid;gap:12px;font-size:14px}.contact-links a{display:flex;align-items:center;gap:10px}.contact-links a:hover{color:var(--gold)}.contact-links svg{width:18px;height:18px;color:var(--gold);flex-shrink:0}
+footer{padding:25px 0;border-top:1px solid var(--line);color:#8994a8;font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){nav{gap:12px;font-size:12px}nav a{gap:4px}nav svg{width:14px;height:14px}.hero{grid-template-columns:1fr;padding:55px 0;gap:25px}.services,.mockups{grid-template-columns:1fr}.device-row{min-height:245px}.laptop{width:46%}.laptop-screen{height:140px}.about{grid-template-columns:1fr}.contact{display:block;padding:26px}.contact-links{margin-top:20px}section{padding:55px 0}}
+@media(max-width:390px){nav{gap:8px;font-size:11px}nav a{gap:3px}nav svg{width:12px;height:12px}.brand{font-size:17px}.device-row{gap:8px}.phone{width:130px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="#">BRAJESH<span>.</span></a>
+<nav>
+<a href="#services"><i data-lucide="briefcase-business"></i> Services</a>
+<a href="#work"><i data-lucide="folder-kanban"></i> Projects</a>
+<a href="#about"><i data-lucide="user-round"></i> About</a>
+<a href="#contact"><i data-lucide="mail"></i> Contact</a>
+</nav>
+</header>
+<main>
+<div class="wrap hero">
+<div>
+<div class="eyebrow">Websites · Mobile Apps · Digital Experiences</div>
+<h1>Turning ideas into <span>digital experiences.</span></h1>
+<p class="lead">I help businesses and organisations build a stronger digital presence through modern websites, mobile app concepts and practical technology solutions.</p>
+<div class="actions">
+<a class="btn primary" href="#contact">Let's discuss your project <i data-lucide="arrow-up-right"></i></a>
+<a class="btn secondary" href="#work"><i data-lucide="folder-open"></i> Explore my work</a>
+</div>
+</div>
+<div class="hero-card">
+<div class="monogram">BS</div>
+<h2>Brajesh Saini</h2>
+<p>Independent Digital Solutions Creator</p>
+<div class="mini-grid">
+<div class="mini"><i data-lucide="globe"></i> Business Websites</div>
+<div class="mini"><i data-lucide="smartphone"></i> Mobile App Concepts</div>
+<div class="mini"><i data-lucide="palette"></i> Custom UI Design</div>
+<div class="mini"><i data-lucide="trending-up"></i> Digital Growth</div>
+</div>
+</div>
+</div>
+
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What I can build</div><h2>Digital solutions for real needs.</h2><p>From a clear online presence to a useful ordering or management experience, each project starts with the goals of the business.</p></div>
+<div class="services">
+<article class="card"><div class="icon"><i data-lucide="globe"></i></div><h3>Business Websites</h3><p>Responsive websites with clear service information, attractive design, contact options and customer-focused layouts.</p></article>
+<article class="card"><div class="icon"><i data-lucide="smartphone"></i></div><h3>Mobile App Concepts</h3><p>App experiences planned around everyday workflows, customer convenience and simple navigation.</p></article>
+<article class="card"><div class="icon"><i data-lucide="briefcase-business"></i></div><h3>Digital Business Tools</h3><p>Custom dashboards, ordering flows and management tools designed to make work more organised.</p></article>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Selected work & concepts</div><h2>Ideas taking shape.</h2><p>Visual previews of product concepts. These are UI concepts, not live deployed applications.</p></div>
+<div class="mockups">
+
+<article class="mock-project">
+<h3>OG PIZZA TOWN</h3><p class="desc">Restaurant ordering experience</p>
+<div class="device-row">
+<div class="phone"><div class="tiny">9:41　●●●</div><div class="appname">OG PIZZA TOWN 🍕</div><div class="tile goldtile">HOT & FRESH<br>Pizza, made for you</div><div class="tiny">POPULAR PICKS</div><div class="food"><i class="foodpic"></i><b>Farmhouse Pizza</b></div><div class="food"><i class="foodpic"></i><b>Cheese Burst</b></div><span class="pill">ORDER NOW</span><div class="navmini"><span>⌂ Home</span><span>♡ Menu</span><span>▣ Cart</span></div></div>
+<div class="laptop"><div class="laptop-screen"><div class="webbar"></div><div class="webhero">FRESHLY BAKED.<br>HAPPINESS DELIVERED.</div><div class="webtiles"><i></i><i></i><i></i></div><div class="fake-line"></div></div><div class="laptop-base"></div></div>
+</div><div class="project-label"><small>Website + Mobile App UI</small><span>Concept Design</span></div>
+</article>
+
+<article class="mock-project">
+<h3>MISSION INSPECTOR</h3><p class="desc">Study planner and syllabus progress</p>
+<div class="device-row">
+<div class="phone"><div class="tiny">9:41　●●●</div><div class="appname">MISSION INSPECTOR</div><div class="tile">Good evening!<br><small>Your goal is waiting.</small></div><div class="tiny">TODAY'S PROGRESS</div><div style="height:7px;background:#e4e7ec;border-radius:8px;margin:7px 0"><div style="height:7px;width:68%;background:#d8a943;border-radius:8px"></div></div><div class="food"><b>Mathematics</b><span style="margin-left:auto">68%</span></div><div class="food"><b>English</b><span style="margin-left:auto">42%</span></div><div class="tile goldtile">+ Plan today's study</div><div class="navmini"><span>⌂ Home</span><span>▤ Plan</span><span>✓ Tasks</span></div></div>
+<div class="laptop"><div class="laptop-screen"><div class="webbar"></div><b style="font-size:9px">Preparation dashboard</b><div class="webtiles"><i></i><i></i><i></i></div><div class="fake-line"></div><div class="fake-line"></div></div><div class="laptop-base"></div></div>
+</div><div class="project-label"><small>Web App + Mobile UI</small><span>Concept Design</span></div>
+</article>
+
+<article class="mock-project">
+<h3>SCHOOL ERP</h3><p class="desc">School administration and staff workflow</p>
+<div class="device-row">
+<div class="phone"><div class="tiny">9:41　●●●</div><div class="appname">SCHOOL ERP</div><div class="tile">School Dashboard<br><small>Academic overview</small></div><div class="food"><b>Students</b><span style="margin-left:auto">—</span></div><div class="food"><b>Teachers</b><span style="margin-left:auto">—</span></div><div class="food"><b>Attendance</b><span style="margin-left:auto">—</span></div><div class="tile goldtile">View Reports</div><div class="navmini"><span>⌂ Home</span><span>♙ Staff</span><span>▤ More</span></div></div>
+<div class="laptop"><div class="laptop-screen"><div class="webbar"></div><div style="display:flex;gap:5px"><i style="width:25%;height:105px;background:#e4e7ec;border-radius:4px"></i><div style="flex:1"><div class="webtiles"><i></i><i></i><i></i></div><div class="fake-line"></div><div class="fake-line"></div></div></div></div><div class="laptop-base"></div></div>
+</div><div class="project-label"><small>Admin Dashboard + Mobile UI</small><span>Concept Design</span></div>
+</article>
+
+<article class="mock-project">
+<h3>SHOP IT</h3><p class="desc">Local store shopping and delivery</p>
+<div class="device-row">
+<div class="phone"><div class="tiny">9:41　●●●</div><div class="appname">SHOP IT</div><div class="tile goldtile">Daily essentials<br>at your doorstep</div><div class="tiny">SHOP BY CATEGORY</div><div class="food"><i class="foodpic" style="background:#9bc7a1"></i><b>Groceries</b></div><div class="food"><i class="foodpic" style="background:#e4b6a1"></i><b>Snacks</b></div><div class="food"><i class="foodpic" style="background:#a8bde0"></i><b>Home care</b></div><span class="pill">EXPLORE STORE</span><div class="navmini"><span>⌂ Home</span><span>⌕ Search</span><span>▣ Cart</span></div></div>
+<div class="laptop"><div class="laptop-screen"><div class="webbar"></div><div class="webhero">EVERYDAY SHOPPING<br>MADE SIMPLE</div><div class="webtiles"><i></i><i></i><i></i></div><div class="fake-line"></div></div><div class="laptop-base"></div></div>
+</div><div class="project-label"><small>E-commerce + Store UI</small><span>Concept Design</span></div>
+</article>
+</div>
+<p class="note">Note: These are illustrative UI mockups for portfolio presentation. They do not represent completed or live client applications.</p>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="about-box"><div class="eyebrow">The approach</div><strong>01 — 04</strong><p>Understand. Design. Build. Improve.</p></div>
+<div><div class="eyebrow">About</div><h2>Practical thinking. Modern design.</h2><p>I'm Brajesh Saini, an independent creator interested in building useful digital products for businesses, schools and local organisations. My focus is on clean interfaces, straightforward user journeys and solutions that solve practical problems.</p><p>I believe technology should make things simpler for both the business owner and the customer.</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact">
+<div><div class="eyebrow">Have a project in mind?</div><h2>Let's build something useful.</h2><p>Tell me what you want to create. Let's discuss the idea.</p></div>
+<div class="contact-links">
+<a href="tel:+919462301990"><i data-lucide="phone"></i> +91 94623 01990</a>
+<a href="mailto:brajeshjourney@gmail.com"><i data-lucide="mail"></i> brajeshjourney@gmail.com</a>
+<a class="btn primary" href="https://wa.me/919462301990?text=Hello%20Brajesh%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Message on WhatsApp</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Brajesh Saini. All rights reserved.</span><span>Designed with clarity · Built for the web</span></div></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+if(window.lucide){lucide.createIcons();}
+</script>
+</body>
+</html>
